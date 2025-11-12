@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Department Messaging System</title>
+<style>
+body { font-family: Arial, sans-serif; background: #f5f5f5; }
+.container { width: 500px; margin: 50px auto; padding: 20px; background: #fff; border-radius: 8px; }
+textarea { width: 100%; height: 80px; }
+button { padding: 10px 20px; margin-top: 10px; }
+.message { border-bottom: 1px solid #ccc; padding: 5px 0; }
+.sender { font-weight: bold; }
+.time { font-size: 0.8em; color: gray; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Send Message</h2>
+  <label>Sender:</label>
+  <input type="text" id="sender" placeholder="Department X or Y">
+  <label>Receiver:</label>
+  <input type="text" id="receiver" placeholder="Department Y or X">
+  <label>Message:</label>
+  <textarea id="message" placeholder="Type your message here"></textarea>
+  <button onclick="sendMessage()">Send</button>
+
+  <h2>Inbox</h2>
+  <input type="text" id="inboxReceiver" placeholder="Enter department to view messages">
+  <button onclick="getMessages()">View Messages</button>
+  <div id="messages"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
